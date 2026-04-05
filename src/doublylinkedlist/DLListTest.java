@@ -431,5 +431,17 @@ public class DLListTest
 
         assertTrue(e instanceof NoSuchElementException);
     }
+    // ----------------------------------------------------------
+    /**
+     * Test with size 2
+     */
+    public void testSize2() {
+        list.add("1");
+        list.add("10");
+        list.add("100");
+        assertEquals(3, list.size());
+        list.clear();
+        assertEquals(0, list.size());
+        }
 
 }
